@@ -32,7 +32,7 @@
     "husky": "9.1.7",
     "lint-staged": "17.6.3",
     "oxfmt": "0.85.0",
-    "oxlint": "1.95.0"
+    "oxlint": "1.100.0"
   },
   "scripts": {
     "build": "esbuild --bundle --platform=node --target=node22 --outfile=dist/index.cjs index.js",
